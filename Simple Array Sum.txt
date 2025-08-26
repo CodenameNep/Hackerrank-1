@@ -1,0 +1,10 @@
+function simpleArraySum(ar) {
+    // Write your code here
+    let n = 0;
+    let res = 0;
+    while(n<ar.length){
+        res += ar[n];
+        n++
+    }
+    return res
+}

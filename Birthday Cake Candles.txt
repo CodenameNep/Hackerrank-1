@@ -1,0 +1,17 @@
+function birthdayCakeCandles(candles) {
+    // Write your code here
+    let alto = 0;
+    let velas = 0;
+    
+    for(let i=0; i<candles.length; i++){
+        if(alto<candles[i]){
+        alto = candles[i];
+        }
+    }
+    for(let i=0; i<candles.length; i++){
+        if(alto == candles[i]){
+        velas++;
+        }
+    }
+    return velas;
+}
